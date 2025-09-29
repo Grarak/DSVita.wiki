@@ -1,6 +1,6 @@
 **This is a list of games that are regularly tested. It does not mean that only these games will run.**
 
-Please keep in mind that even games that are marked as playable can contain heavy graphical glitches and slow framerate (due to autoframeskipping). Additionally all games have been tested with the CPU set to 500MHz. Please open an issue if anything listed isn't accurate.
+Please keep in mind that even games that are marked as playable can contain heavy graphical glitches and slow framerate (due to autoframeskipping), however should at least run at fullspeed or close to it. Additionally all games have been tested with the CPU set to 500MHz. Please open an issue if anything listed isn't accurate.
 
 - Playable, can most likely be played from beginning to end (no guarantee).
 - Works, can boot and perhaps also can be played until a certain section of the game, however can't be finished.
