@@ -127,6 +127,7 @@ Please keep in mind that even games that are marked as playable can contain heav
 - ARM7 Emulation: SoundHle
 - Hle will freeze the game during the first level
 - Too many graphical glitches to be enjoyable
+- Screen flickers heavily in the menu, you have to blindly select the level and characters.
 
 ### Pokemon Ranger - Shadows of Almia
 - v0.8.1
@@ -219,3 +220,135 @@ Please keep in mind that even games that are marked as playable can contain heav
 - v0.8.1
 - Playable
 - ARM7 Emulation: AccurateLle
+
+### Spider-Man - Shattered Dimensions
+- v0.8.1
+- Works
+- ARM7 Emulation: Hle
+- Stutters too much to be enjoyable
+
+### Call of Duty - Black Ops
+- v0.8.1
+- Unplayable
+- ARM7 Emulation: Hle
+- Too slow to be enjoyable
+
+### Sonic Colors
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+- Screen flickers on boot, just keep pressing A
+
+### Kingdom Hearts - Re-coded
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Ghost Trick - Phantom Detective
+- v0.8.1
+- Unplayable
+- ARM7 Emulation: SoundHle
+- Doesn't render correctly
+
+### Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus
+- v0.8.1
+- Works
+- ARM7 Emulation: SoundHle
+- Stutters a lot during duels, disabling audio is recommended
+
+### Plants Vs. Zombies
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Aliens - Infestation
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Pokemon - Black Version 2
+- v0.8.1
+- Playable
+- ARM7 Emulation: SoundHle
+- Slow in big cities
+
+### Phoenix Wright: Ace Attorney
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Final Fantasy XII - Revenant Wings
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Ace Attorney Investigations 2: Prosecutor's Gambit
+- v0.8.1
+- Playable
+- ARM7 Emulation: SoundHle
+- Font doesn't render correctly with Hle
+
+### Mario & Luigi - Partners in Time
+- v0.8.1
+- Unplayable
+- ARM7 Emulation: Hle
+- Characters are too translucent
+
+### Metroid Prime - Hunters
+- v0.8.1
+- Works
+- ARM7 Emulation: Hle
+- Heavy flickering on boot, keep pressing A
+- Menu flickers and doesn't render correctly, you have to blindly navigate it
+
+### Need for Speed - Underground 2
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Ni no Kuni: Dominion of the Dark Djinn
+- v0.8.1
+- Unplayable
+- ARM7 Emulation: SoundHle
+- Battles don't render correctly
+
+### Pokemon - Black Version
+- v0.8.1
+- Playable
+- ARM7 Emulation: SoundHle
+- Slow in big cities
+
+### Pokemon - Platinum Version
+- v0.8.1
+- Works
+- ARM7 Emulation: Hle
+- Distortion world doesn't render correctly
+
+### Rayman DS
+- v0.8.1
+- Works
+- ARM7 Emulation: Hle
+- Runs too slow to be enjoyable
+
+### Rayman - Raving Rabbids
+- v0.8.1
+- Works
+- ARM7 Emulation: Hle
+- Runs too slow to be enjoyable
+
+### Soma Bringer
+- v0.8.1
+- Works
+- ARM7 Emulation: Hle
+- Doesn't render properly
+
+### Sonic Rush Adventure
+- v0.8.1
+- Playable
+- ARM7 Emulation: Hle
+
+### Spectrobes
+- v0.8.1
+- Unplayable
+- ARM7 Emulation: Hle
+- Doesn't render correctly
