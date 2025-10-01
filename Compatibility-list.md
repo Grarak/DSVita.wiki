@@ -242,7 +242,8 @@ Please keep in mind that even games that are marked as playable can contain heav
 ### Kingdom Hearts - Re-coded
 - v0.8.1
 - Playable
-- ARM7 Emulation: Hle
+- ARM7 Emulation: SoundHle
+- Doesn't load save with Hle
 
 ### Ghost Trick - Phantom Detective
 - v0.8.1
