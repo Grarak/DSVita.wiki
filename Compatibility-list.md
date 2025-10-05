@@ -14,8 +14,7 @@ Please keep in mind that even games that are marked as playable can contain heav
 ### Star Wars Episode III - Revenge of the Sith
 - v0.8.1
 - Playable
-- ARM7 Emulation: SoundHle
-- Hle will crash later after first level loads
+- ARM7 Emulation: AccurateLle
 
 ### Kirby - Canvas Curse
 - v0.8.1
