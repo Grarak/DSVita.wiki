@@ -7,7 +7,7 @@ This list assumes that you've have set your CPU to 500MHz.
 ### Gen 4 (Pearl, Diamond, Platinum, HS/SS)
 - Set Arm7 Emulation to HLE
 - Widescreen mode can be used
-- Slower CPU emulation in big towns
+- Slower CPU emulation in big towns (70%)
 - 2x speedup possible in battles
 
 ### Gen 5 (BW/2)
@@ -37,3 +37,36 @@ This list assumes that you've have set your CPU to 500MHz.
 - Set Arm7 Emulation to SoundHLE, HLE will prevent the game from loading its savefile
 - Widescreen mode can be used
 - Has stutters and slowdowns
+
+## The Legend of Zelda (PH/ST)
+- Set Arm7 Emulation to HLE
+- Widescreen mode can be used
+- CPU emulation speed only at 70%
+
+## Ni no Kuni
+- Set Arm7 Emulation to HLE
+- Disable Geometry 3D frameskip
+- Set 3D upscaling to 1x
+
+## Metroid Prime
+- Set Arm7 Emulation to HLE
+- Widescreen mode can be used
+
+## Dragon Quest IX
+- Set Arm7 Emulation to HLE
+- Widescreen mode can be used
+- Many slowdowns
+
+## Dragon Quest V
+- Set Arm7 Emulation to SoundHLE
+- Disable Geometry 3D frameskip
+- Set 3D upscaling to 1x
+
+## Spectrobes
+- Set Arm7 Emulation to SoundHLE
+- Disable Geometry 3D frameskip
+- Set 3D upscaling to 1x
+
+## Kingdom Hearts (Re-coded/356/2 Days)
+- Set Arm7 Emulation to SoundHLE
+- Widescreen mode can be used
