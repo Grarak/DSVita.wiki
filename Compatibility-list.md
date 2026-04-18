@@ -12,6 +12,7 @@ This list assumes that you've have set your CPU to 500MHz.
 
 ### Gen 5 (BW/2)
 - Set Arm7 Emulation to HLE
+- Widescreen mode can be used
 - Watching movie scenes in Pokestar Studios does not work with HLE, set Arm7 Emulation to anything else in this scenario, you can always go back to HLE afterwards for better performance
 - 1.5 speedup possible in battles
 
