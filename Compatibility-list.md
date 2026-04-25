@@ -17,7 +17,7 @@ This list assumes that you've have set your CPU to 500MHz.
 - 1.5 speedup possible in battles
 
 ## Mario Kart
-- Set Arm7 Emulation to HLE
+- Set Arm7 Emulation to HLE, otherwise it will crash entering the last course in a Grand Prix.
 - Widescreen mode can be used
 
 ### CTGP Nitro (ROM hack)
